@@ -18,7 +18,7 @@ Proyek ini menerapkan konsep **array dua dimensi (list bersarang)** untuk merepr
 | Ukuran papan | 3 × 3 |
 | Jumlah pemain | 2 pemain |
 
-### Anggota Kelompok
+### Contributors 
 
 1. **Alfin Cahya Putra Wibowo**
 2. **Fajar Pratama Al Mukson**
@@ -53,11 +53,10 @@ Proyek ini menerapkan konsep **array dua dimensi (list bersarang)** untuk merepr
 ## Struktur Repository
 
 ```text
-tic-tac-toe-python-kelompok-4/
+tic-tac-toe/
 │
 ├── README.md
-├── tic_tac_toe_kelompok4.py
-├── .gitignore
+├── tic_tac_toe.py
 │
 └── docs/
     ├── flowchart/
@@ -78,8 +77,6 @@ tic-tac-toe-python-kelompok-4/
         └── 11-keluar-program.png
 ```
 
-> Folder `docs/screenshots/` disiapkan untuk dokumentasi hasil pengujian. Tambahkan screenshot aktual ke folder tersebut dan gunakan nama file yang sesuai. Nama di atas merupakan panduan penamaan, bukan klaim bahwa seluruh screenshot sudah disertakan.
-
 ---
 
 ## Flowchart
@@ -94,72 +91,6 @@ tic-tac-toe-python-kelompok-4/
 
 ---
 
-## Dokumentasi Program
-
-Tambahkan screenshot aktual program ke folder `docs/screenshots/`. Dokumentasi yang disarankan meliputi:
-
-| No. | Dokumentasi |
-|---:|---|
-| 1 | Tampilan menu utama |
-| 2 | Tampilan papan permainan |
-| 3 | Proses input pilihan pemain |
-| 4 | Validasi input yang tidak valid |
-| 5 | Kondisi kemenangan horizontal |
-| 6 | Kondisi kemenangan vertikal |
-| 7 | Kondisi kemenangan diagonal |
-| 8 | Kondisi permainan seri |
-| 9 | Kondisi seluruh kotak telah terisi |
-| 10 | Pilihan untuk bermain kembali |
-| 11 | Proses keluar dari program |
-
-Setelah gambar diunggah ke GitHub dengan nama file yang sesuai, gambar dapat ditampilkan di bagian ini menggunakan format Markdown, misalnya:
-
-```markdown
-![Tampilan Menu](docs/screenshots/01-tampilan-menu.png)
-```
-
----
-
-## Cara Menjalankan Program
-
-### Persyaratan
-
-- Python 3 telah terpasang pada komputer.
-- Terminal atau aplikasi editor yang dapat menjalankan file Python.
-
-Periksa instalasi Python melalui Terminal:
-
-```bash
-python3 --version
-```
-
-### Langkah Menjalankan
-
-1. Clone repository:
-
-   ```bash
-   git clone https://github.com/USERNAME/tic-tac-toe-python-kelompok-4.git
-   ```
-
-2. Masuk ke folder repository:
-
-   ```bash
-   cd tic-tac-toe-python-kelompok-4
-   ```
-
-3. Jalankan program:
-
-   ```bash
-   python3 tic_tac_toe_kelompok4.py
-   ```
-
-Pada Windows, perintah berikut juga dapat digunakan jika Python terdaftar sebagai `python`:
-
-```bash
-python tic_tac_toe_kelompok4.py
-```
-
----
 
 ## Aturan Permainan
 
@@ -181,23 +112,6 @@ Pemetaan nomor posisi pada papan:
 ---+---+---
  7 | 8 | 9
 ```
-
----
-
-## Pengujian
-
-Pengujian dilakukan terhadap alur utama permainan dan validasi input. Skenario dokumentasi yang perlu dilampirkan mencakup:
-
-- Input bukan angka.
-- Input di luar rentang 1–9.
-- Pemilihan kotak yang sudah terisi.
-- Kemenangan horizontal.
-- Kemenangan vertikal.
-- Kemenangan diagonal.
-- Permainan seri.
-- Menu bermain kembali dan keluar.
-
-Screenshot hasil pengujian aktual dapat dilihat pada folder `docs/screenshots/` setelah dokumentasi dilengkapi.
 
 ---
 
