@@ -110,9 +110,3 @@ Pemetaan nomor posisi pada papan:
 ```
 
 ---
-
----
-
-## Lisensi
-
-Proyek ini dibuat untuk keperluan pembelajaran dan penyelesaian tugas akhir mata kuliah Algoritma dan Pemrograman Dasar.
