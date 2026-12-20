@@ -1,28 +1,24 @@
-# Tic-Tac-Toe Python — Kelompok 4
+# Tic-Tac-Toe Python
 
-Program permainan **Tic-Tac-Toe untuk dua pemain** yang dibuat menggunakan Python sebagai proyek akhir mata kuliah **Algoritma dan Pemrograman Dasar**.
+Program permainan **Tic-Tac-Toe untuk dua pemain** yang dibuat menggunakan Python
 
-Proyek ini menerapkan konsep **array dua dimensi (list bersarang)** untuk merepresentasikan papan permainan berukuran 3 × 3. Dua pemain, X dan O, bermain secara bergantian sampai salah satu pemain menang atau permainan berakhir seri.
+Proyek ini menerapkan konsep **array dua dimensi** untuk merepresentasikan papan permainan berukuran 3 × 3. Dua pemain, X dan O, bermain secara bergantian sampai salah satu pemain menang atau permainan berakhir seri.
 
 ---
 
-## Informasi Proyek
+## Informasi
 
 | Keterangan | Detail |
 |---|---|
 | Nama proyek | Tic-Tac-Toe Python |
-| Mata kuliah | Algoritma dan Pemrograman Dasar |
-| Kelompok | 4 |
 | Bahasa pemrograman | Python |
 | Konsep utama | Array dua dimensi (nested list) |
 | Ukuran papan | 3 × 3 |
 | Jumlah pemain | 2 pemain |
 
-### Contributors 
+### Developer 
 
-1. **Alfin Cahya Putra Wibowo**
-2. **Fajar Pratama Al Mukson**
-3. **Khesya Nurul Fadila**
+**Alfin Cahya Putra Wibowo**
 
 ---
 
@@ -114,10 +110,6 @@ Pemetaan nomor posisi pada papan:
 ```
 
 ---
-
-## Tujuan Pembelajaran
-
-Melalui proyek ini, anggota kelompok mempraktikkan penerapan array dua dimensi dalam sebuah program interaktif. Proyek juga melatih penggunaan fungsi, perulangan, percabangan, validasi input, serta penyusunan logika untuk menentukan kondisi kemenangan dan hasil seri.
 
 ---
 
